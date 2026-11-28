@@ -44,7 +44,7 @@ Meet our outstanding team members! Although based in Hong Kong, our team boasts 
 - **Huanzhang Hu** - Chinese University of Hong Kong (Shenzhen), Master's Candidate 
 - **Yutong Liu** - Chinese University of Hong Kong (Shenzhen), Master's Candidate 
 - **Zeyuan Ren** - Chinese University of Hong Kong, MSc 
-- **Xianxin Lai** - The University of Hong Kong, MSc 
+- **Xianxin Lai** - The University of Hong Kong, MSc - Tony Reynolds Academic Excellence Prize
 - **Bo Chen** - The University of Hong Kong, MSc 
 - **Jiahui Chen** - The University of Hong Kong, MSc 
 - **Dongchen Zheng** - The University of Hong Kong, MSc 
