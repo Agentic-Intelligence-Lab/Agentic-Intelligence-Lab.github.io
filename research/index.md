@@ -114,6 +114,8 @@ For the most up-to-date list of publications, please visit our [Google Scholar p
 
 ### Selected Preprints:
 
+1. Hiro J. Farre-Kaga, Ricardo Shousha, Jiayu Chen, Joseph Abbate, Rory Conlin, Andrew Rothstein, SangKyeun Kim, Rohit Sonker, Minseok Kim, Keith Erickson, Jeff Schneider and Egemen Kolemen, "[AI-driven Model Predictive Control of Tokamak Plasma Profiles](http://agentic-intelligence-lab.org/files/MPC_NEW.pdf)", submitted to Artificial Intelligence Review. <span style="background-color: #e0f7fa; color: #00838f; padding: 2px 6px; border-radius: 3px; font-size: 0.8em;">FU</span>
+
 1. Shijie Pan, Xudong Wu, Qixiu Cheng, Jiayu Chen, and Wenjie Huang, "[Target-based Semi-amortized Dynamic Programming for Complex Crowd Evacuation](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7547078)", submitted to Decision Analysis. <span style="background-color: #e3f2fd; color: #1565c0; padding: 2px 6px; border-radius: 3px; font-size: 0.8em;">T</span>
 
 1. Tianhao Qian, Guilin Qi, and Jiayu Chen, "[Relative Kinetic Utility: Calibrating Cross-Layer Credit for Global Structured LLM Pruning](https://arxiv.org/abs/2605.09008)", submitted to International Conference on Learning Representations (ICLR), 2027. <span style="background-color: #fff3e0; color: #ef6c00; padding: 2px 6px; border-radius: 3px; font-size: 0.8em;">LLM</span>
