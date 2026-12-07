@@ -31,6 +31,7 @@ For more information (including graduation requirements and internship policies)
 {% include section.html %} 
 
 # News
+- 2026-12-07: One paper accepted at Special Track on AI for Social Impact at AAAI (Xudong) 🎉🎉🎉
 - 2026-12-01: Two papers accepted at AAAI (Xianxin, Haijier) 🎉🎉🎉🎉🎉🎉
 - 2026-11-26: Xianxin received “Tony Reynolds Academic Excellence Prize" for outstanding MSc dissertation 🔥🔥🔥
 - 2026-09-25: Three papers accepted at NeurIPS (Xudong, Yang, Haomin, Rohit) 🎉🎉🎉🎉🎉🎉

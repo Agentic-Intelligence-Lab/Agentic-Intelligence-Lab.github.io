@@ -19,6 +19,8 @@ For the most up-to-date list of publications, please visit our [Google Scholar p
 
 ### Conference Papers (with proceedings):
 
+1. Xudong Wu, Zeqing Wu, Jiarui Zhang, Xuhao Fan, Ziang Ding, Yuming Zhuang, Mingqi Yuan, Yilun Du, Hongjie Jia, Yunfei Mu, Jiayu Chen, "[EnergyBridge: Benchmarking Household Energy Management, User Participation, and Grid Flexibility](https://arxiv.org/abs/2608.08691)", accepted in Special Track on AI for Social Impact at AAAI 2027. <span style="background-color: #fff3e0; color: #ef6c00; padding: 2px 6px; border-radius: 3px; font-size: 0.8em;">LLM</span>
+
 1. Xianxin Lai, Ziyi Ding, Weiyu Chen, Xiao-Ping Zhang, and Jiayu Chen, "[State–Readout Decoupling for Latent World Models](http://agentic-intelligence-lab.org/files/SRD.pdf)", accepted in AAAI Conference on Artificial Intelligence (AAAI), 2027. <span style="background-color: #e8f5e9; color: #1b5e20; padding: 2px 6px; border-radius: 3px; font-size: 0.8em;">WM</span> <span style="background-color: #fce4ec; color: #c2185b; padding: 2px 6px; border-radius: 3px; font-size: 0.8em;">RO</span>
 
 1. Haijier Chen, Xiaoquan Sun, Bo Chen, Ziyi Ding, Jiahui Chen, Jiarun Zhu, Huanzhang Hu, Dongchen Zheng, Shoujian Zhang, Mingqi Yuan, and Jiayu Chen, "[GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models](http://agentic-intelligence-lab.org/files/Georefiner.pdf)", accepted in AAAI Conference on Artificial Intelligence (AAAI), 2027. <span style="background-color: #ede7f6; color: #4527a0; padding: 2px 6px; border-radius: 3px; font-size: 0.8em;">VLA</span> <span style="background-color: #fce4ec; color: #c2185b; padding: 2px 6px; border-radius: 3px; font-size: 0.8em;">RO</span>
