@@ -24,7 +24,7 @@ Robotic Agents expands the data and learning sources of multimodal LLMs through 
  
 (If interested, please contact [Dr. Jiayu Chen](https://agentic-intelligence-lab.org/members/jiayu-chen.html) directly. The Ph.D. application system accepts submissions year-round.)  
 
-- ❗❗❗ We are actively recruiting Postdocs, Ph.D.s, and MPhils with backgroud on Nuclear Fusion.
+- ❗❗❗ We are actively recruiting Postdocs, Ph.D.s, and MPhils with backgroud on *Nuclear Fusion* and *LLM/Agentic Infra*.
 
 For more information (including graduation requirements and internship policies), please refer to the respective categories in [openings](https://agentic-intelligence-lab.org/openings/). 
 
