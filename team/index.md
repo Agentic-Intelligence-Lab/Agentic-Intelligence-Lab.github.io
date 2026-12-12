@@ -41,14 +41,16 @@ Meet our outstanding team members! Although based in Hong Kong, our team boasts 
 - **Caihao Sun** - The University of Hong Kong, Ph.D. Candidate
 - **Xiaoquan Sun** - Huazhong University of Science and Technology, Master's Candidate 
 - **Di Wu** - Tongji University, Master's Candidate 
-- **Huanzhang Hu** - Chinese University of Hong Kong (Shenzhen), Master's Candidate 
-- **Yutong Liu** - Chinese University of Hong Kong (Shenzhen), Master's Candidate 
 - **Zeyuan Ren** - Chinese University of Hong Kong, MSc 
 - **Xianxin Lai** - The University of Hong Kong, MSc - Tony Reynolds Academic Excellence Prize
-- **Bo Chen** - The University of Hong Kong, MSc 
-- **Jiahui Chen** - The University of Hong Kong, MSc 
 - **Dongchen Zheng** - The University of Hong Kong, MSc 
 - **Xuhao Fan** - The University of Hong Kong, MSc 
+- **Yaoyutong Shen** - The University of Hong Kong, MSc 
+- **Hongze Ji** - The University of Hong Kong, MSc
+- **Jiayang Hu** - The University of Hong Kong, MSc
+- **Dongjie Ma** - Duke University, MSc 
+- **Yiwei Wang** - Tongji University, Master's Candidate 
+- **Zheyuan Wang** - Tsinghua University, Master's Candidate 
 - **Tianhao Qian** - Southeast University, Undergraduate
 - **Yijun Hong** - South University of Science and Technology, Undergraduate
 - **Mohammad Madadi** - Sharif University of Technology, Undergraduate
@@ -56,7 +58,10 @@ Meet our outstanding team members! Although based in Hong Kong, our team boasts 
 
 ## Alumni
 
+- **Jiahui Chen** - Research Intern, The University of Hong Kong, MSc, 2026.04-2026.12 - RhOS AI (Shanghai)
+- **Huanzhang Hu** - Research Intern, Chinese University of Hong Kong (Shenzhen), MSc, 2026.04-2026.10 - Daimon Robotics (Shenzhen)
+- **Bo Chen** - Research Intern, The University of Hong Kong, MSc, 2025-2026 - Tencent Robotics X (Shenzhen)
 - **Shaopeng Liu** - Postdoc, 2026.04-2026.10 - Postdoc, HKU CDS
-- **Zetian Xu** - The University of Hong Kong, MSc (RIS), 2025-2026 - Noetix Robotics (Beijing)
-- **Haomin Bao** - Chongqing University, Undergraduate, 2025-2026 - MPhil, HKU CDS
-- **Yuxuan Li** - Zhejiang University, Undergraduate, 2025-2026 - PhD, HKUST (Guangzhou)
+- **Zetian Xu** - Research Intern, The University of Hong Kong, MSc (RIS), 2025-2026 - Noetix Robotics (Beijing)
+- **Haomin Bao** - Research Intern, Chongqing University, Undergraduate, 2025-2026 - MPhil, HKU CDS
+- **Yuxuan Li** - Research Intern, Zhejiang University, Undergraduate, 2025-2026 - PhD, HKUST (Guangzhou)
