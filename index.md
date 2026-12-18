@@ -31,6 +31,7 @@ For more information (including graduation requirements and internship policies)
 {% include section.html %} 
 
 # News
+- 2026-12-18: One paper accepted at TMLR (Qijun) 🎉🎉🎉
 - 2026-12-17: Two papers accepted at ICLR (Ziyi, Xudong, Wentse) 🎉🎉🎉🎉🎉🎉
 - 2026-12-07: One paper accepted at Special Track on AI for Social Impact at AAAI (Xudong) 🎉🎉🎉
 - 2026-12-01: Two papers accepted at AAAI (Xianxin, Haijier) 🎉🎉🎉🎉🎉🎉
