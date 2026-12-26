@@ -5,7 +5,7 @@
 
 Our team at the Department of Data and Systems Engineering, The University of Hong Kong, specializes in *Agentic Intelligence*.
 
-*Our lab aims to solve long-term, challenging, and meaningful real-world research problems.*
+*Our lab aims to solve long-term, challenging, and meaningful real-world research problems. More importantly, we develop Tech for Good.*
 
 
 We are interested in advancing the following research areas:  
