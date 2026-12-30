@@ -126,6 +126,8 @@ For the most up-to-date list of publications, please visit our [Google Scholar p
 
 ### Selected Preprints:
 
+1. Mingqi Yuan, Xudong Wu, Dongchen Zheng, and Jiayu Chen, "[CleanRUA: Clean Implementations for Robot-Use Agents](../files/CleanRUA.pdf)", Preprint, December 2026. <span style="background-color: #fce4ec; color: #c2185b; padding: 2px 6px; border-radius: 3px; font-size: 0.8em;">RO</span> <span style="background-color: #fff3e0; color: #ef6c00; padding: 2px 6px; border-radius: 3px; font-size: 0.8em;">LLM</span>
+
 1. Hiro J. Farre-Kaga, Ricardo Shousha, Jiayu Chen, Joseph Abbate, Rory Conlin, Andrew Rothstein, SangKyeun Kim, Rohit Sonker, Minseok Kim, Keith Erickson, Jeff Schneider and Egemen Kolemen, "[AI-driven Model Predictive Control of Tokamak Plasma Profiles](http://agentic-intelligence-lab.org/files/MPC_NEW.pdf)", submitted to Artificial Intelligence Review. <span style="background-color: #e0f7fa; color: #00838f; padding: 2px 6px; border-radius: 3px; font-size: 0.8em;">FU</span>
 
 1. Shijie Pan, Xudong Wu, Qixiu Cheng, Jiayu Chen, and Wenjie Huang, "[Target-based Semi-amortized Dynamic Programming for Complex Crowd Evacuation](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7547078)", submitted to Decision Analysis. <span style="background-color: #e3f2fd; color: #1565c0; padding: 2px 6px; border-radius: 3px; font-size: 0.8em;">T</span>
